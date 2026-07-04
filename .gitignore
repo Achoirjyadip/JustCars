@@ -1,0 +1,42 @@
+# .gitignore - Files to exclude from GitHub
+
+# XAMPP specific
+C:/xampp/
+
+# Database config (exclude sensitive data)
+config/database.php
+*.env
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.sql
+*.zip
+*.rar
+*.7z
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node modules (if any)
+node_modules/
+vendor/
+
+# Compiled files
+*.cache
+*.min.js
+*.min.css

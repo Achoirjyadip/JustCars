@@ -1,0 +1,35 @@
+body {
+    background-image: url('assets/background.jpg'); /* replace with your image path */
+    background-size: cover;        /* fill the screen */
+    background-repeat: no-repeat;  /* no tiling */
+    background-attachment: fixed;  /* stays in place while scrolling */
+    background-position: center;   /* center the image */
+    font-family: Arial, sans-serif;
+    color: #000;                   /* text color */
+}
+
+/* Optional: make content readable on top of the background */
+.card, .filter-wrapper, main, nav.navbar {
+    background-color: rgba(255, 255, 255, 0.85); /* semi-transparent white */
+    border-radius: 5px;
+    padding: 10px;
+}
+
+/* Keep your existing styles */
+h2 {
+    color: #000;
+    text-align: center;
+}
+
+.card {
+    border: 2px solid #000;
+    margin-bottom: 15px;
+}
+
+.button {
+    background-color: #ffcc00;
+    padding: 5px 10px;
+    text-decoration: none;
+    color: #000;
+    border-radius: 4px;
+}
